@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'">
+  <title>ApplyBook — Tech Work Index</title>
+  <meta name="description" content="ApplyBook is a working index of 200 companies hiring for engineering, ML, cloud, data, and SRE roles in India. Official career and internship links, plus a local application tracker.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">SKIP TO CONTENT</a>
+
+  <div class="sheet">
+    <div class="topline">
+      <span>APPLYBOOK / TECH WORK INDEX</span>
+      <span class="topline-mid" id="topline-scope">INDIA · 200 COMPANIES · 4 SEGMENTS</span>
+      <span>UPDATED <span id="topline-date">—</span></span>
+    </div>
+
+    <header class="masthead">
+      <h1 class="wordmark" aria-label="ApplyBook">APPLYBOOK</h1>
+      <div class="masthead-row">
+        <p class="dek">A working index of companies hiring for engineering, ML, cloud, data, and SRE roles in India. Every link goes to an official career portal.</p>
+        <dl class="mast-stats" aria-label="Index summary">
+          <div>
+            <dt>COMPANIES</dt>
+            <dd id="stat-total">—</dd>
+          </div>
+          <div>
+            <dt>TRACKED</dt>
+            <dd id="stat-tracked">0</dd>
+          </div>
+          <div>
+            <dt>LAST CHECK</dt>
+            <dd id="stat-checked">—</dd>
+          </div>
+        </dl>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="Sections">
+      <a class="tab" href="#/jobs" data-route="jobs">
+        <span class="tab-no">01</span>
+        <span class="tab-count" id="tab-jobs-count">—</span>
+        <span class="tab-name">JOBS</span>
+      </a>
+      <a class="tab" href="#/internships" data-route="internships">
+        <span class="tab-no">02</span>
+        <span class="tab-count" id="tab-internships-count">—</span>
+        <span class="tab-name">INTERNSHIPS</span>
+      </a>
+      <a class="tab" href="#/tracker" data-route="tracker">
+        <span class="tab-no">03</span>
+        <span class="tab-count" id="tab-tracker-count">0</span>
+        <span class="tab-name">TRACKER</span>
+      </a>
+    </nav>
+
+    <main id="main" tabindex="-1">
+      <section class="view" id="view-loading" aria-label="Loading">
+        <p class="eyebrow">APPLYBOOK / TECH WORK INDEX</p>
+        <p class="empty-copy">LOADING INDEX…</p>
+      </section>
+
+      <section class="view" id="view-directory" hidden aria-labelledby="dir-title">
+        <header class="view-head">
+          <div>
+            <p class="eyebrow" id="dir-eyebrow">01 / JOBS</p>
+            <h2 class="view-title" id="dir-title">JOBS</h2>
+            <p class="view-desc" id="dir-desc"></p>
+          </div>
+          <p class="view-count" id="dir-total">—</p>
+        </header>
+
+        <form class="controls" id="filters" role="search" aria-label="Filter companies" novalidate>
+          <div class="search-box">
+            <label class="search-label" for="search">SEARCH</label>
+            <input id="search" name="q" type="search" placeholder="COMPANY, CITY, TECH AREA" autocomplete="off" spellcheck="false">
+            <button type="button" class="clear-btn" id="clear-filters" disabled>CLEAR</button>
+          </div>
+
+          <div class="segment-row" id="segment-row" role="group" aria-label="Company segment">
+            <button type="button" class="seg-btn" data-segment="all" aria-pressed="true">ALL <span class="seg-n" data-count="all">—</span></button>
+            <button type="button" class="seg-btn" data-segment="gcc" aria-pressed="false">GCC <span class="seg-n" data-count="gcc">—</span></button>
+            <button type="button" class="seg-btn" data-segment="mnc" aria-pressed="false">MNC <span class="seg-n" data-count="mnc">—</span></button>
+            <button type="button" class="seg-btn" data-segment="startup" aria-pressed="false">STARTUP <span class="seg-n" data-count="startup">—</span></button>
+            <button type="button" class="seg-btn" data-segment="pbc" aria-pressed="false">PBC <span class="seg-n" data-count="pbc">—</span></button>
+          </div>
+
+          <div class="select-row">
+            <label class="field">
+              <span class="field-label">TECH AREA</span>
+              <select id="filter-tech"><option value="all">ALL</option></select>
+            </label>
+            <label class="field">
+              <span class="field-label">CITY</span>
+              <select id="filter-city"><option value="all">ALL</option></select>
+            </label>
+            <label class="field">
+              <span class="field-label">SECTOR</span>
+              <select id="filter-sector"><option value="all">ALL</option></select>
+            </label>
+            <label class="check-field" id="dedicated-field" hidden>
+              <input type="checkbox" id="filter-dedicated">
+              <span>DEDICATED INTERNSHIP PAGES ONLY</span>
+            </label>
+          </div>
+        </form>
+
+        <div class="list-meta">
+          <p id="result-summary" role="status" aria-live="polite">LOADING INDEX…</p>
+          <p id="list-sort" class="mono-muted"></p>
+        </div>
+
+        <div class="table-wrap" id="directory-wrap" hidden>
+          <table class="data-table directory-table" id="directory-table">
+            <colgroup>
+              <col class="col-index">
+              <col class="col-company">
+              <col class="col-tech">
+              <col class="col-offices">
+              <col class="col-link">
+              <col class="col-track">
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">COMPANY / SEGMENT / SECTOR</th>
+                <th scope="col">TECH AREAS</th>
+                <th scope="col">INDIA OFFICES</th>
+                <th scope="col">OFFICIAL LINK</th>
+                <th scope="col">TRACK</th>
+              </tr>
+            </thead>
+            <tbody id="directory-body"></tbody>
+          </table>
+        </div>
+
+        <div class="empty" id="directory-empty" hidden>
+          <p class="empty-title">NO COMPANIES MATCH THESE FILTERS.</p>
+          <p class="empty-copy">Clear the search or filters to bring the index back.</p>
+          <button type="button" class="btn btn-solid" id="empty-reset">RESET FILTERS</button>
+        </div>
+
+        <div class="load-wrap" id="load-wrap" hidden>
+          <button type="button" class="load-btn" id="load-more">LOAD MORE</button>
+        </div>
+        <p class="end-mark" id="list-end" hidden></p>
+      </section>
+
+      <section class="view" id="view-tracker" hidden aria-labelledby="tracker-title">
+        <header class="view-head">
+          <div>
+            <p class="eyebrow">03 / TRACKER</p>
+            <h2 class="view-title" id="tracker-title">TRACKER</h2>
+            <p class="view-desc">A plain to-do list for your applications. Stored only in this browser — export a backup before clearing site data.</p>
+          </div>
+          <p class="view-count" id="tracker-total">0 TRACKED</p>
+        </header>
+
+        <div class="stats" id="tracker-stats" aria-label="Tracker summary">
+          <div class="stat"><span class="stat-label">TRACKED</span><span class="stat-num" data-stat="tracked">0</span></div>
+          <div class="stat"><span class="stat-label">SAVED</span><span class="stat-num" data-stat="saved">0</span></div>
+          <div class="stat"><span class="stat-label">APPLIED</span><span class="stat-num" data-stat="applied">0</span></div>
+          <div class="stat"><span class="stat-label">INTERVIEW</span><span class="stat-num" data-stat="interview">0</span></div>
+          <div class="stat"><span class="stat-label">OFFER</span><span class="stat-num" data-stat="offer">0</span></div>
+          <div class="stat"><span class="stat-label">CLOSED</span><span class="stat-num" data-stat="closed">0</span></div>
+        </div>
+
+        <div class="tracker-bar">
+          <div class="search-box tracker-search">
+            <label class="search-label" for="tracker-search">FILTER</label>
+            <input id="tracker-search" type="search" placeholder="COMPANY, ROLE, NOTE" autocomplete="off" spellcheck="false">
+          </div>
+          <label class="field tracker-status-filter">
+            <span class="field-label">STATUS</span>
+            <select id="tracker-status-filter"><option value="all">ALL</option></select>
+          </label>
+          <div class="tracker-actions">
+            <button type="button" class="btn" id="export-tracker" disabled>EXPORT</button>
+            <button type="button" class="btn" id="import-tracker">IMPORT</button>
+            <input type="file" id="import-file" accept="application/json,.json" hidden>
+            <button type="button" class="btn btn-danger" id="clear-tracker" disabled>CLEAR ALL</button>
+          </div>
+        </div>
+
+        <div class="list-meta">
+          <p id="tracker-summary" role="status" aria-live="polite">NOTHING TRACKED YET</p>
+          <p id="tracker-due" class="mono-muted"></p>
+        </div>
+
+        <div class="table-wrap" id="tracker-wrap" hidden>
+          <table class="data-table tracker-table" id="tracker-table">
+            <colgroup>
+              <col class="t-col-company">
+              <col class="t-col-role">
+              <col class="t-col-status">
+              <col class="t-col-next">
+              <col class="t-col-follow">
+              <col class="t-col-notes">
+              <col class="t-col-actions">
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">COMPANY</th>
+                <th scope="col">ROLE</th>
+                <th scope="col">STATUS</th>
+                <th scope="col">NEXT STEP</th>
+                <th scope="col">FOLLOW-UP</th>
+                <th scope="col">NOTES</th>
+                <th scope="col">ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody id="tracker-body"></tbody>
+          </table>
+        </div>
+
+        <div class="empty" id="tracker-empty">
+          <p class="empty-title">NOTHING TRACKED YET.</p>
+          <p class="empty-copy">Open a company from Jobs or Internships and press TRACK to add it here.</p>
+          <a class="btn btn-solid" href="#/jobs">BROWSE JOBS</a>
+        </div>
+
+        <div class="empty" id="tracker-no-match" hidden>
+          <p class="empty-title">NO TRACKED COMPANIES MATCH.</p>
+          <p class="empty-copy">Clear the tracker search or status filter to see everything again.</p>
+          <button type="button" class="btn btn-solid" id="tracker-filter-reset">CLEAR TRACKER FILTERS</button>
+        </div>
+      </section>
+
+      <section class="view" id="view-error" hidden aria-labelledby="error-title">
+        <div class="empty">
+          <p class="empty-title" id="error-title">COULD NOT LOAD THE INDEX.</p>
+          <p class="empty-copy">The file <code>data/companies.json</code> could not be fetched. Serve the site over HTTP — for example <code>python -m http.server 8000</code> — or open it through GitHub Pages.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <p class="footer-brand">APPLYBOOK</p>
+        <p class="footer-note">TECH WORK INDEX / INDIA</p>
+      </div>
+
+      <details class="method">
+        <summary>METHOD / HOW THIS INDEX IS BUILT <span class="summary-mark" aria-hidden="true">+</span></summary>
+        <div class="method-grid">
+          <div class="method-item">
+            <h3>01 / SEGMENTS</h3>
+            <p><strong>GCC</strong> — India-based global capability and engineering centers of global organizations. <strong>MNC</strong> — multinational IT services, consulting, and enterprise or product firms operating in India. <strong>STARTUP</strong> — venture-backed, high-growth private companies. <strong>PBC</strong> — established product-first companies, including bootstrapped, listed, or scaled product businesses. One primary segment per company; sector and tech-area tags are descriptive.</p>
+          </div>
+          <div class="method-item">
+            <h3>02 / LINKS</h3>
+            <p>Every URL points to an official company domain or official applicant-tracking system tenant. No job boards, aggregators, or tracking parameters. Links are checked with automated HTTP requests; where bot protection blocks automated checks, they are verified manually. Each row records its last verification date.</p>
+          </div>
+          <div class="method-item">
+            <h3>03 / INTERNSHIPS</h3>
+            <p><strong>Dedicated</strong> — a page specifically for internships or students. <strong>Early careers</strong> — a graduate or early-career page that includes internships. <strong>Fallback</strong> — no dedicated page found, so the row links to the careers portal and says so. A fallback is not a claim that the company is currently hiring interns.</p>
+          </div>
+          <div class="method-item">
+            <h3>04 / TECH AREAS</h3>
+            <p>Tech-area tags describe the kinds of engineering work a company typically hires for — software engineering, ML/AI, data, cloud/DevOps, SRE/infrastructure, security, mobile, and embedded/hardware. They are not live vacancy counts. Always check the official career portal for current roles, locations, and eligibility.</p>
+          </div>
+          <div class="method-item">
+            <h3>05 / TRACKER DATA</h3>
+            <p>Tracker entries are stored in this browser's <code>localStorage</code> under <code>applybook.tracker.v1</code>. Nothing is sent to a server. Clearing site data, using another browser, or using another device will not carry entries over — use EXPORT and IMPORT for backups or migration.</p>
+          </div>
+          <div class="method-item">
+            <h3>06 / SOURCE &amp; UPDATES</h3>
+            <p>The index lives in <a href="data/companies.json">data/companies.json</a>. Validation and link checks run through the scripts and GitHub Actions in the repository; the site itself is static HTML, CSS, and JavaScript with no build step, no framework, and no third-party scripts.</p>
+          </div>
+        </div>
+      </details>
+
+      <div class="footer-bottom">
+        <span>STATIC SITE. NO ACCOUNTS. NO ANALYTICS. TRACKER STAYS IN THIS BROWSER.</span>
+        <span id="footer-date">DATA CHECKED —</span>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="track-dialog" class="dialog" aria-labelledby="track-dialog-title">
+    <form id="track-form" novalidate>
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow" id="track-dialog-kicker">TRACKER ENTRY</p>
+          <h2 id="track-dialog-title">Company</h2>
+          <p class="dialog-meta" id="track-dialog-meta"></p>
+        </div>
+        <button type="button" class="icon-btn" id="track-close" aria-label="Close tracker entry">×</button>
+      </div>
+
+      <div class="form-grid">
+        <label class="field">
+          <span class="field-label">STATUS</span>
+          <select id="entry-status"></select>
+        </label>
+        <label class="field">
+          <span class="field-label">FOLLOW-UP DATE</span>
+          <input id="entry-followup" type="date">
+        </label>
+        <label class="field span-2">
+          <span class="field-label">ROLE APPLIED FOR</span>
+          <input id="entry-role" type="text" maxlength="120" placeholder="e.g. Backend Engineer" autocomplete="off">
+        </label>
+        <label class="field span-2">
+          <span class="field-label">NEXT STEP</span>
+          <input id="entry-next" type="text" maxlength="160" placeholder="e.g. Finish OA, request referral" autocomplete="off">
+        </label>
+        <label class="field span-2">
+          <span class="field-label">NOTES</span>
+          <textarea id="entry-notes" rows="4" maxlength="2000" placeholder="Referral, recruiter name, questions, dates…"></textarea>
+        </label>
+      </div>
+
+      <div class="dialog-links">
+        <a class="text-link" id="track-careers-link" href="#" target="_blank" rel="noopener noreferrer">CAREERS PORTAL ↗</a>
+        <a class="text-link" id="track-internships-link" href="#" target="_blank" rel="noopener noreferrer">INTERNSHIPS PAGE ↗</a>
+      </div>
+
+      <div class="dialog-actions">
+        <button type="submit" class="btn btn-solid" id="entry-save">SAVE ENTRY</button>
+        <button type="button" class="btn btn-danger" id="entry-remove">REMOVE</button>
+        <button type="button" class="btn" id="entry-cancel">CANCEL</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="confirm-dialog" class="dialog dialog-sm" aria-labelledby="confirm-title">
+    <div class="dialog-body">
+      <div class="dialog-head">
+        <h2 id="confirm-title">CONFIRM</h2>
+        <button type="button" class="icon-btn" data-close-dialog="confirm-dialog" aria-label="Close confirmation">×</button>
+      </div>
+      <p class="dialog-copy" id="confirm-copy"></p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-solid" id="confirm-ok">CONFIRM</button>
+        <button type="button" class="btn" id="confirm-cancel">CANCEL</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="import-dialog" class="dialog dialog-sm" aria-labelledby="import-title">
+    <div class="dialog-body">
+      <div class="dialog-head">
+        <h2 id="import-title">IMPORT TRACKER</h2>
+        <button type="button" class="icon-btn" data-close-dialog="import-dialog" aria-label="Close import options">×</button>
+      </div>
+      <p class="dialog-copy" id="import-copy"></p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-solid" id="import-merge">MERGE</button>
+        <button type="button" class="btn" id="import-replace">REPLACE</button>
+        <button type="button" class="btn" id="import-cancel">CANCEL</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <div class="noscript">APPLYBOOK NEEDS JAVASCRIPT TO FILTER THE INDEX AND STORE YOUR TRACKER LOCALLY. THE RAW DATA IS AVAILABLE AT <a href="data/companies.json">DATA/COMPANIES.JSON</a>.</div>
+  </noscript>
+</body>
+</html>

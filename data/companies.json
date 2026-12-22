@@ -1,0 +1,5173 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "2026-12-22",
+    "total": 200,
+    "counts": {
+      "gcc": 50,
+      "mnc": 50,
+      "startup": 50,
+      "pbc": 50
+    }
+  },
+  "companies": [
+    {
+      "id": "airbus-india",
+      "name": "Airbus India",
+      "segment": "gcc",
+      "sectors": [
+        "Aerospace"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.airbus.com/en/careers/life-at-airbus/working-here/working-at-airbus-india",
+      "internshipsUrl": "https://www.airbus.com/en/careers/students-and-graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India careers page; filter the global students page to India."
+    },
+    {
+      "id": "amazon-india",
+      "name": "Amazon India",
+      "segment": "gcc",
+      "sectors": [
+        "Big Tech",
+        "Cloud",
+        "Retail"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Pune",
+        "Gurugram",
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.amazon.jobs/en/search?base_query=&country=IND&loc_query=India",
+      "internshipsUrl": "https://atoz.amazon/en-us/jobs/career-programs/university/internships",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers search is pre-filtered to India; filter internships by location."
+    },
+    {
+      "id": "amd-india",
+      "name": "AMD India",
+      "segment": "gcc",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.amd.com/en/corporate/careers.html",
+      "internshipsUrl": "https://www.amd.com/en/corporate/careers/student-programs.html",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "american-express-india",
+      "name": "American Express India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.americanexpress.com/en-us/careers/",
+      "internshipsUrl": "https://www.americanexpress.com/en-us/careers/student-programs/global-students-page.html",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "apple-india",
+      "name": "Apple India",
+      "segment": "gcc",
+      "sectors": [
+        "Big Tech",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "cloud",
+        "mobile",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Gurugram",
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.apple.com/careers/in/",
+      "internshipsUrl": "https://www.apple.com/careers/in/work-at-apple/students.html",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India-specific careers and students pages."
+    },
+    {
+      "id": "applied-materials-india",
+      "name": "Applied Materials India",
+      "segment": "gcc",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Chennai"
+      ],
+      "careersUrl": "https://careers.appliedmaterials.com/careers",
+      "internshipsUrl": "https://jobs.appliedmaterials.com/category/interns-jobs/95/8502608/1",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "arm-india",
+      "name": "Arm India",
+      "segment": "gcc",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Noida"
+      ],
+      "careersUrl": "https://careers.arm.com/",
+      "internshipsUrl": "https://careers.arm.com/emerging-talent",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Emerging Talent page covers interns and graduates; filter location to India."
+    },
+    {
+      "id": "atlassian-india",
+      "name": "Atlassian India",
+      "segment": "gcc",
+      "sectors": [
+        "Enterprise Software",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.atlassian.com/company/careers",
+      "internshipsUrl": "https://www.atlassian.com/company/careers/earlycareers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Early careers page covers internships and graduate roles, including India dates."
+    },
+    {
+      "id": "barclays-india",
+      "name": "Barclays India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Mumbai",
+        "Noida",
+        "Chennai"
+      ],
+      "careersUrl": "https://home.barclays/careers/",
+      "internshipsUrl": "https://search.jobs.barclays/early-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "boeing-india",
+      "name": "Boeing India",
+      "segment": "gcc",
+      "sectors": [
+        "Aerospace"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Chennai",
+        "Hyderabad",
+        "Gurugram"
+      ],
+      "careersUrl": "https://jobs.boeing.com/",
+      "internshipsUrl": "https://jobs.boeing.com/internships",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Global careers and internships pages; filter location to India."
+    },
+    {
+      "id": "bosch-global-software-technologies",
+      "name": "Bosch Global Software Technologies",
+      "segment": "gcc",
+      "sectors": [
+        "Automotive",
+        "Industrial",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Coimbatore",
+        "Pune",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.bosch-softwaretechnologies.com/en/careers/",
+      "internshipsUrl": "https://www.bosch-softwaretechnologies.com/en/careers/students-and-graduates/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Internships, apprenticeships and graduate programs on the students page."
+    },
+    {
+      "id": "cisco-india",
+      "name": "Cisco India",
+      "segment": "gcc",
+      "sectors": [
+        "Networking",
+        "Enterprise Software",
+        "Security"
+      ],
+      "techAreas": [
+        "swe",
+        "cloud",
+        "sre",
+        "security",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Pune",
+        "Gurugram"
+      ],
+      "careersUrl": "https://careers.cisco.com/global/en",
+      "internshipsUrl": "https://careers.cisco.com/global/en/internships-and-co-ops",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "citi-india",
+      "name": "Citi India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Pune",
+        "Chennai",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://jobs.citi.com/",
+      "internshipsUrl": "https://jobs.citi.com/early-career-programs",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Global careers site; filter location to India."
+    },
+    {
+      "id": "coca-cola-india",
+      "name": "Coca-Cola India",
+      "segment": "gcc",
+      "sectors": [
+        "FMCG"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Gurugram"
+      ],
+      "careersUrl": "https://careers.coca-colacompany.com/?store_id=India",
+      "internshipsUrl": "https://www.coca-colacompany.com/careers/early-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India roles via careers portal; early-careers page is global."
+    },
+    {
+      "id": "continental-india",
+      "name": "Continental India",
+      "segment": "gcc",
+      "sectors": [
+        "Automotive"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Pune",
+        "Chennai",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.continental.com/en/career/",
+      "internshipsUrl": "https://www.continental.com/en/career/your-career-level/students-and-graduates/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "cummins-india",
+      "name": "Cummins India",
+      "segment": "gcc",
+      "sectors": [
+        "Industrial",
+        "Automotive",
+        "Energy"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Pune"
+      ],
+      "careersUrl": "https://cummins.jobs/",
+      "internshipsUrl": "https://earlycareers.cummins.jobs/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "deutsche-bank-india",
+      "name": "Deutsche Bank India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Mumbai",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.db.com/",
+      "internshipsUrl": "https://careers.db.com/students-graduates/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Global careers site; filter location to India."
+    },
+    {
+      "id": "goldman-sachs-india",
+      "name": "Goldman Sachs India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.goldmansachs.com/careers",
+      "internshipsUrl": "https://www.goldmansachs.com/careers/students",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "google-india",
+      "name": "Google India",
+      "segment": "gcc",
+      "sectors": [
+        "Big Tech",
+        "Cloud",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Gurugram",
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.google.com/about/careers/applications/",
+      "internshipsUrl": "https://www.google.com/about/careers/applications/students/",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "honeywell-india",
+      "name": "Honeywell India",
+      "segment": "gcc",
+      "sectors": [
+        "Industrial",
+        "Aerospace",
+        "Automation"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Gurugram",
+        "Pune",
+        "Madurai"
+      ],
+      "careersUrl": "https://careers.honeywell.com/en/sites/Honeywell",
+      "internshipsUrl": "https://careers.honeywell.com/en/sites/Honeywell/pages/student-and-grads",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "hsbc-india",
+      "name": "HSBC India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Hyderabad",
+        "Bengaluru",
+        "Pune",
+        "Mumbai",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.hsbc.com/careers/where-we-hire/india",
+      "internshipsUrl": "https://www.hsbc.com/careers/students-and-graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "infineon-india",
+      "name": "Infineon Technologies India",
+      "segment": "gcc",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.infineon.com/careers",
+      "internshipsUrl": "https://www.infineon.com/careers/students-graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "intel-india",
+      "name": "Intel India",
+      "segment": "gcc",
+      "sectors": [
+        "Semiconductors",
+        "Big Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://jobs.intel.com/en",
+      "internshipsUrl": "https://jobs.intel.com/en/internships",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "john-deere-india",
+      "name": "John Deere India",
+      "segment": "gcc",
+      "sectors": [
+        "Agriculture",
+        "Industrial"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Pune"
+      ],
+      "careersUrl": "https://www.deere.com/en-us/our-company/careers",
+      "internshipsUrl": "https://www.deere.com/en-us/our-company/careers/students-and-recent-graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "jpmorgan-chase-india",
+      "name": "JPMorgan Chase India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune"
+      ],
+      "careersUrl": "https://www.jpmorganchase.com/careers",
+      "internshipsUrl": "https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "lowes-india",
+      "name": "Lowe's India",
+      "segment": "gcc",
+      "sectors": [
+        "Retail"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://talent.lowes.com/in/en",
+      "internshipsUrl": "https://talent.lowes.com/in/en",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Search India listings for intern and graduate roles."
+    },
+    {
+      "id": "mastercard-india",
+      "name": "Mastercard India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI",
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Gurugram",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.mastercard.com/us/en/",
+      "internshipsUrl": "https://careers.mastercard.com/us/en/early-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Global careers and early careers pages; filter location to India."
+    },
+    {
+      "id": "mercedes-benz-rd-india",
+      "name": "Mercedes-Benz R&D India",
+      "segment": "gcc",
+      "sectors": [
+        "Automotive"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Pune"
+      ],
+      "careersUrl": "https://www.mbrdi.co.in/careers",
+      "internshipsUrl": "https://group.mercedes-benz.com/careers/students/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "micron-india",
+      "name": "Micron India",
+      "segment": "gcc",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Hyderabad",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.micron.com/careers",
+      "internshipsUrl": "https://in.micron.com/about/careers/university-recruiting",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India university recruiting page covers internships and new-grad programs."
+    },
+    {
+      "id": "microsoft-india",
+      "name": "Microsoft India",
+      "segment": "gcc",
+      "sectors": [
+        "Big Tech",
+        "Cloud",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Gurugram",
+        "Noida"
+      ],
+      "careersUrl": "https://apply.careers.microsoft.com/careers",
+      "internshipsUrl": "https://careers.microsoft.com/v2/global/en/universityinternship",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "moodys-india",
+      "name": "Moody's India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI",
+        "Data/Analytics"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Gurugram"
+      ],
+      "careersUrl": "https://careers.moodys.com/en",
+      "internshipsUrl": "https://careers.moodys.com/en/early-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "morgan-stanley-india",
+      "name": "Morgan Stanley India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.morganstanley.com/people",
+      "internshipsUrl": "https://www.morganstanley.com/people-opportunities/students-graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "nvidia-india",
+      "name": "NVIDIA India",
+      "segment": "gcc",
+      "sectors": [
+        "Semiconductors",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.nvidia.com/en-in/about-nvidia/careers/",
+      "internshipsUrl": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "paypal-india",
+      "name": "PayPal India",
+      "segment": "gcc",
+      "sectors": [
+        "Fintech",
+        "Payments"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Chennai",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.pypl.com/home/",
+      "internshipsUrl": "https://careers.pypl.com/university-hiring/university-overview/",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "philips-india",
+      "name": "Philips India",
+      "segment": "gcc",
+      "sectors": [
+        "Healthcare",
+        "Consumer Electronics"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Pune"
+      ],
+      "careersUrl": "https://www.careers.philips.com/in/en",
+      "internshipsUrl": "https://www.careers.philips.com/student/in/en",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India careers and student pages cover internships and graduate programs."
+    },
+    {
+      "id": "procter-gamble-india",
+      "name": "Procter & Gamble India",
+      "segment": "gcc",
+      "sectors": [
+        "FMCG"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.pgcareers.com/in/en",
+      "internshipsUrl": "https://www.pgcareers.com/in/en/internships",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India-specific careers and internships pages."
+    },
+    {
+      "id": "qualcomm-india",
+      "name": "Qualcomm India",
+      "segment": "gcc",
+      "sectors": [
+        "Semiconductors",
+        "Telecom"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "mobile",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Noida"
+      ],
+      "careersUrl": "https://careers.qualcomm.com/careers",
+      "internshipsUrl": "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/india",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India-specific internships and early-in-career opportunities page."
+    },
+    {
+      "id": "schneider-electric-india",
+      "name": "Schneider Electric India",
+      "segment": "gcc",
+      "sectors": [
+        "Energy",
+        "Industrial"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.se.com/in/en/about-us/careers/overview/",
+      "internshipsUrl": "https://www.se.com/in/en/about-us/careers/overview/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Filter India careers for internships and graduate roles."
+    },
+    {
+      "id": "shell-india",
+      "name": "Shell India",
+      "segment": "gcc",
+      "sectors": [
+        "Energy"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Chennai"
+      ],
+      "careersUrl": "https://www.shell.com/careers.html",
+      "internshipsUrl": "https://www.shell.com/careers/about-careers-at-shell/assessed-internships.html",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "siemens-technology-india",
+      "name": "Siemens Technology India",
+      "segment": "gcc",
+      "sectors": [
+        "Industrial",
+        "Automation"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Chennai",
+        "Pune",
+        "Noida"
+      ],
+      "careersUrl": "https://jobs.siemens.com/en_US/externaljobs",
+      "internshipsUrl": "https://www.siemens.com/en-us/company/jobs/growth-careers/internships/",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "standard-chartered-india",
+      "name": "Standard Chartered India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Chennai",
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.sc.com/en/global-careers/",
+      "internshipsUrl": "https://www.sc.com/en/global-careers/early-careers/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "target-in-india",
+      "name": "Target in India",
+      "segment": "gcc",
+      "sectors": [
+        "Retail"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://india.target.com/careers",
+      "internshipsUrl": "https://india.target.com/careers/campus-recruitment",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Campus page covers campus hires and interns."
+    },
+    {
+      "id": "tesco-bengaluru",
+      "name": "Tesco Bengaluru",
+      "segment": "gcc",
+      "sectors": [
+        "Retail"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.tescobengaluru.com/careers/",
+      "internshipsUrl": "https://www.tescobengaluru.com/learning/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Early-career programmes covered on the learning page."
+    },
+    {
+      "id": "texas-instruments-india",
+      "name": "Texas Instruments India",
+      "segment": "gcc",
+      "sectors": [
+        "Semiconductors"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.ti.com/en/sites/CX",
+      "internshipsUrl": "https://careers.ti.com/en/sites/CX/pages/students-new-grads",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "thomson-reuters-india",
+      "name": "Thomson Reuters India",
+      "segment": "gcc",
+      "sectors": [
+        "Media",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.thomsonreuters.com/en/careers",
+      "internshipsUrl": "https://www.thomsonreuters.com/en/careers/campus-careers",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "uber-india",
+      "name": "Uber India",
+      "segment": "gcc",
+      "sectors": [
+        "Big Tech",
+        "Transportation Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "sre",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Gurugram"
+      ],
+      "careersUrl": "https://jobs.uber.com/en/",
+      "internshipsUrl": "https://jobs.uber.com/en/teams/emerging-talent/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Emerging Talent page covers internships; filter location to India."
+    },
+    {
+      "id": "ubs-india",
+      "name": "UBS India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Pune",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.ubs.com/global/en/careers/about-us/locations/india.html",
+      "internshipsUrl": "https://www.ubs.com/global/en/careers/early-careers.html",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "India careers and early-careers pages cover internships and graduate programs."
+    },
+    {
+      "id": "visa-india",
+      "name": "Visa India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI",
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.visa.co.in/careers.html",
+      "internshipsUrl": "https://www.visa.co.in/careers/university-recruiting.html",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India careers and university recruiting pages."
+    },
+    {
+      "id": "walmart-global-tech-india",
+      "name": "Walmart Global Tech India",
+      "segment": "gcc",
+      "sectors": [
+        "Retail",
+        "Big Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Chennai",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://tech.walmart.com/content/walmart-global-tech/en_us/careers.html",
+      "internshipsUrl": "https://careers.walmart.com/us/en/home/careers-areas/early-careers-global-tech",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "wells-fargo-india",
+      "name": "Wells Fargo India",
+      "segment": "gcc",
+      "sectors": [
+        "BFSI"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai"
+      ],
+      "careersUrl": "https://www.wellsfargojobs.com/en/locations/wf-india-and-philippines",
+      "internshipsUrl": "https://www.wellsfargojobs.com/en/early-careers/international-programs/india-programs/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India Early Careers page covers internships and graduate programs."
+    },
+    {
+      "id": "accenture-india",
+      "name": "Accenture India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Mumbai",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.accenture.com/in-en/careers",
+      "internshipsUrl": "https://www.accenture.com/in-en/careers/life-at-accenture/internships-students",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "adobe-india",
+      "name": "Adobe India",
+      "segment": "mnc",
+      "sectors": [
+        "Design Software",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Noida",
+        "Gurugram",
+        "Mumbai"
+      ],
+      "careersUrl": "https://careers.adobe.com/us/en",
+      "internshipsUrl": "https://careers.adobe.com/us/en/intern-and-graduate",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter country to India."
+    },
+    {
+      "id": "autodesk-india",
+      "name": "Autodesk India",
+      "segment": "mnc",
+      "sectors": [
+        "Design Software",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Pune",
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.autodesk.com/careers",
+      "internshipsUrl": "https://www.autodesk.com/careers/students",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Students page covers internships and new-grad roles; filter to India."
+    },
+    {
+      "id": "birlasoft",
+      "name": "Birlasoft",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Noida",
+        "Gurugram",
+        "Pune",
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai"
+      ],
+      "careersUrl": "https://www.birlasoft.com/careers",
+      "internshipsUrl": "https://www.birlasoft.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Campus-to-Corporate program; jobs on the careers portal."
+    },
+    {
+      "id": "cadence-design-systems-india",
+      "name": "Cadence Design Systems India",
+      "segment": "mnc",
+      "sectors": [
+        "Semiconductors",
+        "Design Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Noida",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune"
+      ],
+      "careersUrl": "https://www.cadence.com/en_US/home/company/life-at-cadence/careers.html",
+      "internshipsUrl": "https://www.cadence.com/en_US/home/company/careers/interns-and-new-grads.html",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Interns and New Grads page covers India roles; applications via Workday."
+    },
+    {
+      "id": "capgemini-india",
+      "name": "Capgemini India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting",
+        "Engineering Services"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Noida"
+      ],
+      "careersUrl": "https://www.capgemini.com/in-en/careers/",
+      "internshipsUrl": "https://www.capgemini.com/in-en/careers/career-paths/students-and-graduates/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "coforge",
+      "name": "Coforge",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Noida",
+        "Greater Noida",
+        "Gurugram",
+        "Hyderabad",
+        "Bengaluru",
+        "Pune"
+      ],
+      "careersUrl": "https://careers.coforge.com/coforge/",
+      "internshipsUrl": "https://careers.coforge.com/coforge/freshers-page",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Fresher hiring page covers campus drives and eligibility."
+    },
+    {
+      "id": "cognizant-india",
+      "name": "Cognizant India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Chennai",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Mumbai",
+        "Gurugram"
+      ],
+      "careersUrl": "https://careers.cognizant.com/india-en/",
+      "internshipsUrl": "https://careers.cognizant.com/india-en/pathways-to-cognizant/students-and-new-grads/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "dassault-systemes-india",
+      "name": "Dassault Systèmes India",
+      "segment": "mnc",
+      "sectors": [
+        "Design Software",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Mumbai",
+        "Bengaluru",
+        "Gurugram",
+        "Noida"
+      ],
+      "careersUrl": "https://www.3ds.com/careers",
+      "internshipsUrl": "https://www.3ds.com/careers/students-graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter country to India."
+    },
+    {
+      "id": "dell-technologies-india",
+      "name": "Dell Technologies India",
+      "segment": "mnc",
+      "sectors": [
+        "Hardware",
+        "Enterprise IT"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Pune",
+        "Gurugram",
+        "Noida"
+      ],
+      "careersUrl": "https://jobs.dell.com/",
+      "internshipsUrl": "https://jobs.dell.com/en/india-students",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Students page covers internships; filter location to India."
+    },
+    {
+      "id": "deloitte-india",
+      "name": "Deloitte India",
+      "segment": "mnc",
+      "sectors": [
+        "Consulting",
+        "Audit & Assurance"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad",
+        "Gurugram",
+        "Pune",
+        "Chennai"
+      ],
+      "careersUrl": "https://www.deloitte.com/in/en/careers.html",
+      "internshipsUrl": "https://www.deloitte.com/in/en/careers/explore-your-fit/students.html",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "dxc-technology-india",
+      "name": "DXC Technology India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Noida",
+        "Gurugram",
+        "Pune"
+      ],
+      "careersUrl": "https://careers.dxc.com/",
+      "internshipsUrl": "https://careers.dxc.com/job-search-results/?category=Apprentice%20%26%20Interns",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Apprentice and intern roles filtered on the careers portal."
+    },
+    {
+      "id": "epam-systems-india",
+      "name": "EPAM Systems India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Digital Engineering"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Hyderabad",
+        "Bengaluru",
+        "Pune",
+        "Chennai",
+        "Coimbatore"
+      ],
+      "careersUrl": "https://careers.epam.com/en/jobs",
+      "internshipsUrl": "https://welcome.epam.in/graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "ericsson-india",
+      "name": "Ericsson India",
+      "segment": "mnc",
+      "sectors": [
+        "Telecom",
+        "Networking"
+      ],
+      "techAreas": [
+        "swe",
+        "cloud",
+        "security",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Gurugram",
+        "Noida",
+        "Chennai",
+        "Hyderabad",
+        "Kolkata"
+      ],
+      "careersUrl": "https://www.ericsson.com/en/careers",
+      "internshipsUrl": "https://www.ericsson.com/en/careers/students-early-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "eviden-india",
+      "name": "Eviden India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Cybersecurity",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru",
+        "Chennai",
+        "Pune"
+      ],
+      "careersUrl": "https://eviden.com/en/careers",
+      "internshipsUrl": "https://eviden.com/en/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Global careers page; filter for India openings."
+    },
+    {
+      "id": "ey-india",
+      "name": "EY India",
+      "segment": "mnc",
+      "sectors": [
+        "Consulting",
+        "Audit & Assurance"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad",
+        "Kolkata",
+        "Chennai"
+      ],
+      "careersUrl": "https://www.ey.com/en_in/careers",
+      "internshipsUrl": "https://www.ey.com/en_in/careers/student-entry-level-programs",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "genpact",
+      "name": "Genpact",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Business Process Services",
+        "Data/Analytics"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Hyderabad",
+        "Bengaluru",
+        "Noida",
+        "Kolkata",
+        "Pune"
+      ],
+      "careersUrl": "https://www.genpact.com/careers",
+      "internshipsUrl": "https://www.genpact.com/careers/campus",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "globant-india",
+      "name": "Globant India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Digital Engineering"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://career.globant.com/",
+      "internshipsUrl": "https://career.globant.com/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "hcltech",
+      "name": "HCLTech",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Engineering Services",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Noida",
+        "Bengaluru",
+        "Chennai",
+        "Hyderabad",
+        "Pune",
+        "Kolkata"
+      ],
+      "careersUrl": "https://careers.hcltech.com/",
+      "internshipsUrl": "https://careers.hcltech.com/content/Find-Your-Best-Path/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Find Your Best Path covers college graduates and early-career programs."
+    },
+    {
+      "id": "hpe-india",
+      "name": "Hewlett Packard Enterprise India",
+      "segment": "mnc",
+      "sectors": [
+        "Enterprise IT",
+        "Hardware",
+        "Networking"
+      ],
+      "techAreas": [
+        "swe",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Gurugram"
+      ],
+      "careersUrl": "https://careers.hpe.com/us/en",
+      "internshipsUrl": "https://careers.hpe.com/us/en/students",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "hexaware-technologies",
+      "name": "Hexaware Technologies",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Chennai",
+        "Pune",
+        "Bengaluru",
+        "Noida",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://jobs.hexaware.com/",
+      "internshipsUrl": "https://jobs.hexaware.com/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Jobs via the careers portal; Mavericks graduate program."
+    },
+    {
+      "id": "hp-india",
+      "name": "HP India",
+      "segment": "mnc",
+      "sectors": [
+        "Hardware",
+        "Enterprise IT"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Gurugram",
+        "Pune",
+        "Chennai",
+        "Mumbai"
+      ],
+      "careersUrl": "https://jobs.hp.com/",
+      "internshipsUrl": "https://jobs.hp.com/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Internships and graduate roles link to filtered job searches."
+    },
+    {
+      "id": "ibm-india",
+      "name": "IBM India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Enterprise Software",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Gurugram",
+        "Noida"
+      ],
+      "careersUrl": "https://www.ibm.com/in-en/careers",
+      "internshipsUrl": "https://www.ibm.com/in-en/careers/internships",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "infosys",
+      "name": "Infosys",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Mysuru",
+        "Thiruvananthapuram"
+      ],
+      "careersUrl": "https://www.infosys.com/careers/",
+      "internshipsUrl": "https://www.infosys.com/careers/graduates.html",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Graduates hub; InStep internships listed separately."
+    },
+    {
+      "id": "kpmg-india",
+      "name": "KPMG India",
+      "segment": "mnc",
+      "sectors": [
+        "Consulting",
+        "Audit & Assurance"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Kolkata"
+      ],
+      "careersUrl": "https://kpmg.com/in/en/careers.html",
+      "internshipsUrl": "https://kpmg.com/in/en/careers/students.html",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "kyndryl-india",
+      "name": "Kyndryl India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Cloud",
+        "Managed Services"
+      ],
+      "techAreas": [
+        "swe",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Noida",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.kyndryl.com/in/en/careers",
+      "internshipsUrl": "https://www.kyndryl.com/in/en/careers/early-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "ltimindtree",
+      "name": "LTIMindtree (LTM)",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Kolkata"
+      ],
+      "careersUrl": "https://www.ltm.com/india-careers",
+      "internshipsUrl": "https://www.ltm.com/india-careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Now branded LTM; no standalone early-careers page found."
+    },
+    {
+      "id": "mphasis",
+      "name": "Mphasis",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "Mumbai"
+      ],
+      "careersUrl": "https://careers.mphasis.com/home.html",
+      "internshipsUrl": "https://careers.mphasis.com/home/hot-jobs/category/campus-programs.html",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "nagarro-india",
+      "name": "Nagarro India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Digital Engineering"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Noida",
+        "Bengaluru",
+        "Pune",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.nagarro.com/en/careers/india",
+      "internshipsUrl": "https://www.nagarro.com/en/careers/india",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "India job search; no separate early-careers page."
+    },
+    {
+      "id": "netapp-india",
+      "name": "NetApp India",
+      "segment": "mnc",
+      "sectors": [
+        "Data Storage",
+        "Enterprise IT",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune"
+      ],
+      "careersUrl": "https://careers.netapp.com/",
+      "internshipsUrl": "https://careers.netapp.com/entry-level-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "nokia-india",
+      "name": "Nokia India",
+      "segment": "mnc",
+      "sectors": [
+        "Telecom",
+        "Networking"
+      ],
+      "techAreas": [
+        "swe",
+        "cloud",
+        "security",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Chennai",
+        "Noida",
+        "Mumbai",
+        "Hyderabad",
+        "Pune"
+      ],
+      "careersUrl": "https://www.nokia.com/careers/",
+      "internshipsUrl": "https://www.nokia.com/careers/students-and-graduates/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "ntt-data-india",
+      "name": "NTT DATA India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru",
+        "Chennai",
+        "Hyderabad",
+        "Pune",
+        "Noida"
+      ],
+      "careersUrl": "https://www.nttdata.com/en-in/careers",
+      "internshipsUrl": "https://www.nttdata.com/en-in/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Graduate and early-career roles listed on the careers portal."
+    },
+    {
+      "id": "oracle-india",
+      "name": "Oracle India",
+      "segment": "mnc",
+      "sectors": [
+        "Enterprise Software",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Gurugram",
+        "Pune",
+        "Mumbai",
+        "Chennai"
+      ],
+      "careersUrl": "https://www.oracle.com/in/careers/",
+      "internshipsUrl": "https://www.oracle.com/in/careers/students-grads/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "persistent-systems",
+      "name": "Persistent Systems",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Digital Engineering"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Bengaluru",
+        "Hyderabad",
+        "Nagpur",
+        "Mumbai",
+        "Chennai"
+      ],
+      "careersUrl": "https://careers.persistent.com/",
+      "internshipsUrl": "https://www.persistent.com/careers/early-careers-campus-program",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "publicis-sapient-india",
+      "name": "Publicis Sapient India",
+      "segment": "mnc",
+      "sectors": [
+        "Digital Consulting",
+        "IT Services"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Bengaluru",
+        "Hyderabad",
+        "Noida",
+        "Pune"
+      ],
+      "careersUrl": "https://careers.publicissapient.com/",
+      "internshipsUrl": "https://careers.publicissapient.com/early-career",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "pwc-india",
+      "name": "PwC India",
+      "segment": "mnc",
+      "sectors": [
+        "Consulting",
+        "Audit & Assurance"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad",
+        "Kolkata",
+        "Pune"
+      ],
+      "careersUrl": "https://www.pwc.in/careers.html",
+      "internshipsUrl": "https://www.pwc.in/careers/campus-careers.html",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Campus page covers student programmes and internships."
+    },
+    {
+      "id": "red-hat-india",
+      "name": "Red Hat India",
+      "segment": "mnc",
+      "sectors": [
+        "Enterprise Software",
+        "Cloud",
+        "Open Source"
+      ],
+      "techAreas": [
+        "swe",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Pune",
+        "Mumbai",
+        "New Delhi"
+      ],
+      "careersUrl": "https://www.redhat.com/en/jobs",
+      "internshipsUrl": "https://www.redhat.com/en/jobs/career-paths/emerging-talent",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Emerging Talent page lists India internship and apprenticeship programs."
+    },
+    {
+      "id": "salesforce-india",
+      "name": "Salesforce India",
+      "segment": "mnc",
+      "sectors": [
+        "Enterprise Software",
+        "Cloud",
+        "CRM"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Hyderabad",
+        "Bengaluru",
+        "Mumbai",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.salesforce.com/company/careers/locations/india/",
+      "internshipsUrl": "https://www.salesforce.com/company/careers/university/",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Futureforce page covers internships and new-grad roles; filter to India."
+    },
+    {
+      "id": "sap-india",
+      "name": "SAP India",
+      "segment": "mnc",
+      "sectors": [
+        "Enterprise Software",
+        "Cloud",
+        "Data/Analytics"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Gurugram",
+        "Pune",
+        "Mumbai",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://jobs.sap.com/en/",
+      "internshipsUrl": "https://jobs.sap.com/en/students-and-graduates/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "servicenow-india",
+      "name": "ServiceNow India",
+      "segment": "mnc",
+      "sectors": [
+        "Enterprise Software",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Hyderabad",
+        "Bengaluru",
+        "Pune",
+        "Mumbai"
+      ],
+      "careersUrl": "https://careers.servicenow.com/",
+      "internshipsUrl": "https://careers.servicenow.com/early-careers/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "sopra-steria-india",
+      "name": "Sopra Steria India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Noida",
+        "Bengaluru",
+        "Chennai",
+        "Pune",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://careers.soprasteria.in/",
+      "internshipsUrl": "https://careers.soprasteria.com/students-and-graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Links to global students and graduates page; filter location to India."
+    },
+    {
+      "id": "synopsys-india",
+      "name": "Synopsys India",
+      "segment": "mnc",
+      "sectors": [
+        "Semiconductors",
+        "Design Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Noida",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai"
+      ],
+      "careersUrl": "https://careers.synopsys.com/",
+      "internshipsUrl": "https://careers.synopsys.com/early-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "tcs",
+      "name": "Tata Consultancy Services (TCS)",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Chennai",
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Kolkata"
+      ],
+      "careersUrl": "https://www.tcs.com/careers/india",
+      "internshipsUrl": "https://www.tcs.com/careers/india/entry-level",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Entry-level hub; research internships listed separately."
+    },
+    {
+      "id": "tech-mahindra",
+      "name": "Tech Mahindra",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Telecom",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Hyderabad",
+        "Noida",
+        "Bengaluru",
+        "Chennai",
+        "Mumbai"
+      ],
+      "careersUrl": "https://careers.techmahindra.com/",
+      "internshipsUrl": "https://registration.techmahindra.com/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "E-Campus fresher registration portal; jobs also on the careers portal."
+    },
+    {
+      "id": "thoughtworks-india",
+      "name": "Thoughtworks India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.thoughtworks.com/careers",
+      "internshipsUrl": "https://www.thoughtworks.com/careers/graduates",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Graduates page covers early-careers hiring; filter location to India."
+    },
+    {
+      "id": "ust-india",
+      "name": "UST India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Digital Transformation"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Thiruvananthapuram",
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Pune",
+        "Kochi"
+      ],
+      "careersUrl": "https://www.ust.com/en/careers",
+      "internshipsUrl": "https://www.ust.com/en/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Job search on the careers portal."
+    },
+    {
+      "id": "virtusa-india",
+      "name": "Virtusa India",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Chennai",
+        "Hyderabad",
+        "Bengaluru",
+        "Pune",
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.virtusa.com/careers",
+      "internshipsUrl": "https://www.virtusa.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Campus and entry-level tracks described on the careers page."
+    },
+    {
+      "id": "wipro",
+      "name": "Wipro",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Kolkata",
+        "Kochi"
+      ],
+      "careersUrl": "https://careers.wipro.com/",
+      "internshipsUrl": "https://careers.wipro.com/content/Early-Careers/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "workday-india",
+      "name": "Workday India",
+      "segment": "mnc",
+      "sectors": [
+        "Enterprise Software",
+        "Cloud"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Hyderabad",
+        "Pune",
+        "Bengaluru",
+        "Mumbai",
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.workday.com/en-us/company/careers/overview.html",
+      "internshipsUrl": "https://www.workday.com/en-us/company/careers/early-career.html",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Filter location to India."
+    },
+    {
+      "id": "zensar-technologies",
+      "name": "Zensar Technologies",
+      "segment": "mnc",
+      "sectors": [
+        "IT Services",
+        "Consulting"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Hyderabad",
+        "Bengaluru",
+        "Chennai",
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.zensar.com/careers",
+      "internshipsUrl": "https://www.zensar.com/careers/learning-academy",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Learning Academy page covers graduate and fresher programs."
+    },
+    {
+      "id": "acko",
+      "name": "Acko",
+      "segment": "startup",
+      "sectors": [
+        "Insurtech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.acko.com/careers/",
+      "internshipsUrl": "https://www.acko.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "agrostar",
+      "name": "AgroStar",
+      "segment": "startup",
+      "sectors": [
+        "Agritech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Pune"
+      ],
+      "careersUrl": "https://corporate.agrostar.in/join-us",
+      "internshipsUrl": "https://corporate.agrostar.in/join-us",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Join Us page links to AgroStar's Darwinbox job board."
+    },
+    {
+      "id": "airmeet",
+      "name": "Airmeet",
+      "segment": "startup",
+      "sectors": [
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Remote — India"
+      ],
+      "careersUrl": "https://www.airmeet.com/hub/career/",
+      "internshipsUrl": "https://www.airmeet.com/hub/career/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Remote-first team."
+    },
+    {
+      "id": "apna",
+      "name": "Apna",
+      "segment": "startup",
+      "sectors": [
+        "HR Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.apna.co/",
+      "internshipsUrl": "https://careers.apna.co/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "atomicwork",
+      "name": "Atomicwork",
+      "segment": "startup",
+      "sectors": [
+        "SaaS",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.atomicwork.com/company/careers",
+      "internshipsUrl": "https://www.atomicwork.com/company/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "bombay-shaving-company",
+      "name": "Bombay Shaving Company",
+      "segment": "startup",
+      "sectors": [
+        "D2C"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Gurugram"
+      ],
+      "careersUrl": "https://www.bombayshavingcompany.com/pages/careers",
+      "internshipsUrl": "https://www.bombayshavingcompany.com/pages/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page lists roles, including internships."
+    },
+    {
+      "id": "captain-fresh",
+      "name": "Captain Fresh",
+      "segment": "startup",
+      "sectors": [
+        "B2B Commerce",
+        "Logistics"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://captainfresh.zohorecruit.com/jobs/Careers",
+      "internshipsUrl": "https://captainfresh.zohorecruit.com/jobs/Careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official Zoho Recruit job board."
+    },
+    {
+      "id": "coinswitch",
+      "name": "CoinSwitch",
+      "segment": "startup",
+      "sectors": [
+        "Fintech",
+        "Crypto"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://recruiterflow.com/coinswitch/jobs",
+      "internshipsUrl": "https://recruiterflow.com/coinswitch/jobs",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official CoinSwitch job board."
+    },
+    {
+      "id": "cred",
+      "name": "CRED",
+      "segment": "startup",
+      "sectors": [
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.cred.club/",
+      "internshipsUrl": "https://careers.cred.club/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "cropin",
+      "name": "Cropin",
+      "segment": "startup",
+      "sectors": [
+        "Agritech",
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.cropin.com/career/",
+      "internshipsUrl": "https://www.cropin.com/career/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Roles listed via Cropin's Keka job board."
+    },
+    {
+      "id": "dehaat",
+      "name": "DeHaat",
+      "segment": "startup",
+      "sectors": [
+        "Agritech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Patna",
+        "Gurugram"
+      ],
+      "careersUrl": "https://agrevolution.in/careers",
+      "internshipsUrl": "https://agrevolution.in/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official careers page on agrevolution.in."
+    },
+    {
+      "id": "fi-money",
+      "name": "Fi Money",
+      "segment": "startup",
+      "sectors": [
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://fi.money/careers",
+      "internshipsUrl": "https://fi.money/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page links to Fi's Lever job board."
+    },
+    {
+      "id": "hasura",
+      "name": "Hasura",
+      "segment": "startup",
+      "sectors": [
+        "SaaS",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://promptql.io/careers",
+      "internshipsUrl": "https://promptql.io/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Hasura now operates as PromptQL; roles on Gem."
+    },
+    {
+      "id": "healthplix",
+      "name": "HealthPlix",
+      "segment": "startup",
+      "sectors": [
+        "Healthtech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://recruit.healthplix.com/jobs/Careers",
+      "internshipsUrl": "https://recruit.healthplix.com/jobs/Careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official Zoho Recruit job board."
+    },
+    {
+      "id": "infra-market",
+      "name": "Infra.Market",
+      "segment": "startup",
+      "sectors": [
+        "B2B Commerce"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Mumbai"
+      ],
+      "careersUrl": "https://infra.market/careers/",
+      "internshipsUrl": "https://infra.market/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Resume submission via the careers page."
+    },
+    {
+      "id": "jar",
+      "name": "Jar",
+      "segment": "startup",
+      "sectors": [
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.myjar.app/careers",
+      "internshipsUrl": "https://www.myjar.app/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Intern roles listed on the careers page and ATS; no separate page."
+    },
+    {
+      "id": "jupiter-money",
+      "name": "Jupiter Money",
+      "segment": "startup",
+      "sectors": [
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://jupiter.money/careers/",
+      "internshipsUrl": "https://jupiter.money/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page links to Jupiter's Keka job board."
+    },
+    {
+      "id": "khatabook",
+      "name": "Khatabook",
+      "segment": "startup",
+      "sectors": [
+        "Fintech",
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://khatabook.com/hiring/",
+      "internshipsUrl": "https://khatabook.com/hiring/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official careers page; jobs via TurboHire."
+    },
+    {
+      "id": "kreditbee",
+      "name": "KreditBee",
+      "segment": "startup",
+      "sectors": [
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.kreditbee.in/careers",
+      "internshipsUrl": "https://www.kreditbee.in/careers/nurture",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Nurture: six-month programme for students and early-career engineers."
+    },
+    {
+      "id": "licious",
+      "name": "Licious",
+      "segment": "startup",
+      "sectors": [
+        "D2C"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.licious.in/careers",
+      "internshipsUrl": "https://www.licious.in/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "livspace",
+      "name": "Livspace",
+      "segment": "startup",
+      "sectors": [
+        "PropTech",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.livspace.com/in/careers",
+      "internshipsUrl": "https://careers.livspace.com/index.html",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Fresher/intern registration and job alerts on the careers portal."
+    },
+    {
+      "id": "meesho",
+      "name": "Meesho",
+      "segment": "startup",
+      "sectors": [
+        "E-commerce"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.meesho.io/jobs",
+      "internshipsUrl": "https://www.meesho.io/early-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Early Careers hub covers internships, campus and graduate roles."
+    },
+    {
+      "id": "moglix",
+      "name": "Moglix",
+      "segment": "startup",
+      "sectors": [
+        "B2B Commerce"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Noida"
+      ],
+      "careersUrl": "https://corporate.moglix.com/careers",
+      "internshipsUrl": "https://corporate.moglix.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings listed on Moglix's FlexiEle job board."
+    },
+    {
+      "id": "netradyne",
+      "name": "Netradyne",
+      "segment": "startup",
+      "sectors": [
+        "Mobility",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "ml",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.netradyne.com/company/careers",
+      "internshipsUrl": "https://www.netradyne.com/company/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "ninjacart",
+      "name": "Ninjacart",
+      "segment": "startup",
+      "sectors": [
+        "Agritech",
+        "Logistics"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://ninjacart.com/careers/",
+      "internshipsUrl": "https://ninjacart.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official careers page; openings via Darwinbox."
+    },
+    {
+      "id": "nobroker",
+      "name": "NoBroker",
+      "segment": "startup",
+      "sectors": [
+        "PropTech",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.nobroker.in/careers",
+      "internshipsUrl": "https://www.nobroker.in/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official careers page; jobs also on SmartRecruiters."
+    },
+    {
+      "id": "pixxel",
+      "name": "Pixxel",
+      "segment": "startup",
+      "sectors": [
+        "Space Tech",
+        "Deeptech"
+      ],
+      "techAreas": [
+        "ml",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.pixxel.space/careers",
+      "internshipsUrl": "https://www.pixxel.space/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings listed via Pixxel's Darwinbox job board."
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "segment": "startup",
+      "sectors": [
+        "Insurtech",
+        "Healthtech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.plumhq.com/careers",
+      "internshipsUrl": "https://www.plumhq.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "porter",
+      "name": "Porter",
+      "segment": "startup",
+      "sectors": [
+        "Logistics"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://porter.in/careers",
+      "internshipsUrl": "https://porter.in/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page links to Porter's Darwinbox job board."
+    },
+    {
+      "id": "qure-ai",
+      "name": "Qure.ai",
+      "segment": "startup",
+      "sectors": [
+        "Healthtech",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://career.qure.ai/jobs/Careers",
+      "internshipsUrl": "https://career.qure.ai/jobs/Careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official Zoho Recruit job board; includes research fellowships."
+    },
+    {
+      "id": "rapido",
+      "name": "Rapido",
+      "segment": "startup",
+      "sectors": [
+        "Mobility"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.rapido.bike/Careers",
+      "internshipsUrl": "https://www.rapido.bike/Careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page links to Rapido's Darwinbox job board."
+    },
+    {
+      "id": "razorpay",
+      "name": "Razorpay",
+      "segment": "startup",
+      "sectors": [
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://razorpay.com/careers/",
+      "internshipsUrl": "https://razorpay.com/buildathon/",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Internships link is the student AI Buildathon; regular roles on Greenhouse."
+    },
+    {
+      "id": "rocketlane",
+      "name": "Rocketlane",
+      "segment": "startup",
+      "sectors": [
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Chennai"
+      ],
+      "careersUrl": "https://careers.kula.ai/rocketlane",
+      "internshipsUrl": "https://careers.kula.ai/rocketlane",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Roles listed on Kula; internships appear among openings."
+    },
+    {
+      "id": "rupeek",
+      "name": "Rupeek",
+      "segment": "startup",
+      "sectors": [
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://rupeek.com/careers",
+      "internshipsUrl": "https://rupeek.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "sarvam-ai",
+      "name": "Sarvam AI",
+      "segment": "startup",
+      "sectors": [
+        "AI/ML",
+        "Deeptech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.sarvam.ai/careers",
+      "internshipsUrl": "https://www.sarvam.ai/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings on Ashby; intern roles appear among openings."
+    },
+    {
+      "id": "shiprocket",
+      "name": "Shiprocket",
+      "segment": "startup",
+      "sectors": [
+        "Logistics"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Gurugram"
+      ],
+      "careersUrl": "https://careers.shiprocket.in/",
+      "internshipsUrl": "https://careers.shiprocket.in/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "skyroot-aerospace",
+      "name": "Skyroot Aerospace",
+      "segment": "startup",
+      "sectors": [
+        "Space Tech",
+        "Deeptech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.skyroot.in/careers",
+      "internshipsUrl": "https://www.skyroot.in/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page includes internships and the Kalpana Fellowship."
+    },
+    {
+      "id": "slice",
+      "name": "slice",
+      "segment": "startup",
+      "sectors": [
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "security",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://slice.bank.in/careers",
+      "internshipsUrl": "https://slice.bank.in/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Open positions listed on the careers page."
+    },
+    {
+      "id": "sprinto",
+      "name": "Sprinto",
+      "segment": "startup",
+      "sectors": [
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Remote — India"
+      ],
+      "careersUrl": "https://sprinto.com/careers/",
+      "internshipsUrl": "https://sprinto.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Remote-first; roles listed on Lever."
+    },
+    {
+      "id": "stellapps",
+      "name": "Stellapps",
+      "segment": "startup",
+      "sectors": [
+        "Agritech",
+        "Deeptech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "embedded"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.stellapps.com/career/",
+      "internshipsUrl": "https://www.stellapps.com/career/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "superops",
+      "name": "SuperOps",
+      "segment": "startup",
+      "sectors": [
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Chennai"
+      ],
+      "careersUrl": "https://superops.com/careers",
+      "internshipsUrl": "https://superops.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "teachmint",
+      "name": "Teachmint",
+      "segment": "startup",
+      "sectors": [
+        "EdTech",
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.teachmint.com/careers",
+      "internshipsUrl": "https://www.teachmint.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Open roles are listed on the careers page via Keka."
+    },
+    {
+      "id": "the-whole-truth",
+      "name": "The Whole Truth",
+      "segment": "startup",
+      "sectors": [
+        "D2C"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Mumbai"
+      ],
+      "careersUrl": "https://thewholetruthfoods.com/pages/careers",
+      "internshipsUrl": "https://thewholetruthfoods.com/pages/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "vahan",
+      "name": "Vahan",
+      "segment": "startup",
+      "sectors": [
+        "HR Tech",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.vahan.ai/careers/",
+      "internshipsUrl": "https://www.vahan.ai/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "wakefit",
+      "name": "Wakefit",
+      "segment": "startup",
+      "sectors": [
+        "D2C",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://wakefit.darwinbox.in/ms/candidate/careers",
+      "internshipsUrl": "https://www.wakefit.co/sleepintern/",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Sleep Internship is a dedicated two-month programme."
+    },
+    {
+      "id": "workindia",
+      "name": "WorkIndia",
+      "segment": "startup",
+      "sectors": [
+        "HR Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Mumbai"
+      ],
+      "careersUrl": "https://workindia.app.param.ai/jobs/",
+      "internshipsUrl": "https://workindia.app.param.ai/jobs/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official careers portal on Param.ai."
+    },
+    {
+      "id": "wysa",
+      "name": "Wysa",
+      "segment": "startup",
+      "sectors": [
+        "Healthtech",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.wysa.com/careers",
+      "internshipsUrl": "https://www.wysa.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page lists open roles, including internships."
+    },
+    {
+      "id": "zepto",
+      "name": "Zepto",
+      "segment": "startup",
+      "sectors": [
+        "Quick Commerce"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.zeptonow.com/s/careers",
+      "internshipsUrl": "https://www.zeptonow.com/s/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page links to Zepto's BambooHR job board."
+    },
+    {
+      "id": "zetwerk",
+      "name": "Zetwerk",
+      "segment": "startup",
+      "sectors": [
+        "B2B Commerce"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.zetwerk.com/careers/",
+      "internshipsUrl": "https://www.zetwerk.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Job listings powered by SenseHQ."
+    },
+    {
+      "id": "zluri",
+      "name": "Zluri",
+      "segment": "startup",
+      "sectors": [
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.zluri.com/careers",
+      "internshipsUrl": "https://www.zluri.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Roles listed via Zluri's Keka job board."
+    },
+    {
+      "id": "browserstack",
+      "name": "BrowserStack",
+      "segment": "pbc",
+      "sectors": [
+        "Developer Tools",
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "cloud",
+        "sre",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Remote — India"
+      ],
+      "careersUrl": "https://www.browserstack.com/careers",
+      "internshipsUrl": "https://www.browserstack.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Remote-first; campus and intern roles posted on Workday."
+    },
+    {
+      "id": "chargebee",
+      "name": "Chargebee",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Chennai",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.chargebee.com/company/careers/",
+      "internshipsUrl": "https://www.chargebee.com/company/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No dedicated internship page; openings listed on the careers portal."
+    },
+    {
+      "id": "clevertap",
+      "name": "CleverTap",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "MarTech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://clevertap.com/careers/",
+      "internshipsUrl": "https://clevertap.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No dedicated internship page; openings via Kula."
+    },
+    {
+      "id": "darwinbox",
+      "name": "Darwinbox",
+      "segment": "pbc",
+      "sectors": [
+        "HR Tech",
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Hyderabad",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.darwinbox.com/careers",
+      "internshipsUrl": "https://www.darwinbox.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No dedicated internship page; openings via Darwinbox ATS."
+    },
+    {
+      "id": "delhivery",
+      "name": "Delhivery",
+      "segment": "pbc",
+      "sectors": [
+        "Logistics"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.delhivery.com/careers",
+      "internshipsUrl": "https://www.delhivery.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "druva",
+      "name": "Druva",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Data Protection",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.druva.com/why-druva/explore/careers",
+      "internshipsUrl": "https://www.druva.com/why-druva/explore/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers FAQ mentions an internship programme; roles listed via Greenhouse."
+    },
+    {
+      "id": "eternal-zomato",
+      "name": "Eternal (Zomato)",
+      "segment": "pbc",
+      "sectors": [
+        "Food Delivery",
+        "Quick Commerce",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.eternal.com/careers/",
+      "internshipsUrl": "https://www.eternal.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "fractal",
+      "name": "Fractal Analytics",
+      "segment": "pbc",
+      "sectors": [
+        "AI/ML",
+        "Data/Analytics"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru",
+        "Gurugram"
+      ],
+      "careersUrl": "https://fractal.wd1.myworkdayjobs.com/Careers",
+      "internshipsUrl": "https://fractal.wd1.myworkdayjobs.com/campuscareersite",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Campus site covers summer internships and Imagineer graduate roles."
+    },
+    {
+      "id": "freshworks",
+      "name": "Freshworks",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Chennai",
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.freshworks.com/company/careers/",
+      "internshipsUrl": "https://www.freshworks.com/company/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No dedicated internship page; roles listed via SmartRecruiters."
+    },
+    {
+      "id": "gupshup",
+      "name": "Gupshup",
+      "segment": "pbc",
+      "sectors": [
+        "AI/ML",
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.gupshup.ai/careers",
+      "internshipsUrl": "https://www.gupshup.ai/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings listed on the careers page."
+    },
+    {
+      "id": "haptik",
+      "name": "Haptik",
+      "segment": "pbc",
+      "sectors": [
+        "AI/ML",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.haptik.ai/careers",
+      "internshipsUrl": "https://www.haptik.ai/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Occasional intern roles posted on the careers page."
+    },
+    {
+      "id": "healthifyme",
+      "name": "HealthifyMe",
+      "segment": "pbc",
+      "sectors": [
+        "Healthtech",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.healthifyme.com/careers/",
+      "internshipsUrl": "https://www.healthifyme.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings on Darwinbox linked from careers."
+    },
+    {
+      "id": "honasa",
+      "name": "Honasa Consumer (Mamaearth)",
+      "segment": "pbc",
+      "sectors": [
+        "D2C",
+        "Beauty",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Gurugram"
+      ],
+      "careersUrl": "https://honasa.in/pages/careers",
+      "internshipsUrl": "https://honasa.in/pages/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "icertis",
+      "name": "Icertis",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "security"
+      ],
+      "indiaLocations": [
+        "Pune"
+      ],
+      "careersUrl": "https://www.icertis.com/company/careers/",
+      "internshipsUrl": "https://www.icertis.com/company/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No dedicated internship page; openings on the careers portal."
+    },
+    {
+      "id": "imagine-marketing",
+      "name": "Imagine Marketing (boAt)",
+      "segment": "pbc",
+      "sectors": [
+        "D2C",
+        "Consumer Electronics"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Mumbai"
+      ],
+      "careersUrl": "https://www.boat-lifestyle.com/pages/boat-careers",
+      "internshipsUrl": "https://www.boat-lifestyle.com/pages/boat-careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page lists functions; apply via email or LinkedIn."
+    },
+    {
+      "id": "info-edge",
+      "name": "Info Edge (Naukri)",
+      "segment": "pbc",
+      "sectors": [
+        "Internet",
+        "HR Tech",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Noida"
+      ],
+      "careersUrl": "https://careers.infoedge.com/",
+      "internshipsUrl": "https://careers.infoedge.com/infoedge/culture",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Graduate Traineeship & Internship Program: 2- and 6-month tech internships."
+    },
+    {
+      "id": "innovaccer",
+      "name": "Innovaccer",
+      "segment": "pbc",
+      "sectors": [
+        "Healthtech",
+        "AI/ML",
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Noida",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://innovaccer.ai/careers",
+      "internshipsUrl": "https://innovaccer.ai/careers/jobs?type=early-career-opportunities",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Early-career filter covers interns and apprentices."
+    },
+    {
+      "id": "ixigo",
+      "name": "ixigo",
+      "segment": "pbc",
+      "sectors": [
+        "Travel",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.ixigo.com/",
+      "internshipsUrl": "https://careers.ixigo.com/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings on the careers site; occasional intern roles."
+    },
+    {
+      "id": "kissflow",
+      "name": "Kissflow",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Chennai"
+      ],
+      "careersUrl": "https://careers.kissflow.com/",
+      "internshipsUrl": "https://careers.kissflow.com/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Occasional intern roles posted as individual listings."
+    },
+    {
+      "id": "kovai",
+      "name": "Kovai.co",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Coimbatore"
+      ],
+      "careersUrl": "https://www.kovai.co/careers/",
+      "internshipsUrl": "https://www.kovai.co/internship/",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Six-month structured internship programme in Coimbatore."
+    },
+    {
+      "id": "leadsquared",
+      "name": "LeadSquared",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "CRM"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.leadsquared.com/careers/",
+      "internshipsUrl": "https://www.leadsquared.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No dedicated internship page; openings via Darwinbox."
+    },
+    {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "segment": "pbc",
+      "sectors": [
+        "D2C",
+        "Consumer Tech",
+        "Eyewear"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.lenskart.com/careers-at-lenskart",
+      "internshipsUrl": "https://www.lenskart.com/careers-at-lenskart",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page embeds Lenskart's official job board."
+    },
+    {
+      "id": "makemytrip",
+      "name": "MakeMyTrip",
+      "segment": "pbc",
+      "sectors": [
+        "Travel",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.makemytrip.com/",
+      "internshipsUrl": "https://careers.makemytrip.com/prod/campus/internship",
+      "internshipLinkType": "dedicated",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "The Launchpad is a two-month internship programme; campus hub at /campus."
+    },
+    {
+      "id": "mathco",
+      "name": "MathCo",
+      "segment": "pbc",
+      "sectors": [
+        "Data/Analytics",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://mathco.com/careers/",
+      "internshipsUrl": "https://mathco.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Campus hiring details on the careers page."
+    },
+    {
+      "id": "mindtickle",
+      "name": "Mindtickle",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Pune",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://jobs.lever.co/mindtickle",
+      "internshipsUrl": "https://jobs.lever.co/mindtickle",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official careers page is the Lever job board."
+    },
+    {
+      "id": "moengage",
+      "name": "MoEngage",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "MarTech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.moengage.com/careers/",
+      "internshipsUrl": "https://www.moengage.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No dedicated internship page; openings via Kula."
+    },
+    {
+      "id": "mu-sigma",
+      "name": "Mu Sigma",
+      "segment": "pbc",
+      "sectors": [
+        "Data/Analytics",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.mu-sigma.com/career/",
+      "internshipsUrl": "https://www.mu-sigma.com/career/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No current internship programme; fresher hiring via the careers page."
+    },
+    {
+      "id": "nykaa",
+      "name": "Nykaa",
+      "segment": "pbc",
+      "sectors": [
+        "E-commerce",
+        "Beauty",
+        "D2C"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Gurugram"
+      ],
+      "careersUrl": "https://careers.nykaa.com/",
+      "internshipsUrl": "https://careers.nykaa.com/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "observe-ai",
+      "name": "Observe.AI",
+      "segment": "pbc",
+      "sectors": [
+        "AI/ML",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.observe.ai/careers",
+      "internshipsUrl": "https://www.observe.ai/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "paytm",
+      "name": "Paytm",
+      "segment": "pbc",
+      "sectors": [
+        "Fintech",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "Noida",
+        "Bengaluru",
+        "Mumbai"
+      ],
+      "careersUrl": "https://paytm.com/careers/",
+      "internshipsUrl": "https://paytm.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Careers page links to Paytm's Lever job board."
+    },
+    {
+      "id": "pb-fintech",
+      "name": "PB Fintech (PolicyBazaar)",
+      "segment": "pbc",
+      "sectors": [
+        "Insurance Tech",
+        "Fintech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Gurugram",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.policybazaar.com/careers/",
+      "internshipsUrl": "https://www.policybazaar.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "physicswallah",
+      "name": "PhysicsWallah",
+      "segment": "pbc",
+      "sectors": [
+        "EdTech",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Noida"
+      ],
+      "careersUrl": "https://pwhr.darwinbox.in/ms/candidatev2/a62d7a6e288992/careers/home",
+      "internshipsUrl": "https://pwhr.darwinbox.in/ms/candidatev2/a62d7a6e288992/careers/home",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Official Darwinbox careers portal."
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "segment": "pbc",
+      "sectors": [
+        "Developer Tools",
+        "SaaS"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "security"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://www.postman.com/company/careers/",
+      "internshipsUrl": "https://www.postman.com/company/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No dedicated internship page; intern roles appear on the open-positions board."
+    },
+    {
+      "id": "practo",
+      "name": "Practo",
+      "segment": "pbc",
+      "sectors": [
+        "Healthtech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.practo.com/practo/",
+      "internshipsUrl": "https://careers.practo.com/practo/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Official careers job board."
+    },
+    {
+      "id": "quantiphi",
+      "name": "Quantiphi",
+      "segment": "pbc",
+      "sectors": [
+        "AI/ML",
+        "Data/Analytics"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru",
+        "Thiruvananthapuram"
+      ],
+      "careersUrl": "https://quantiphi.com/careers/",
+      "internshipsUrl": "https://quantiphi.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "sigmoid",
+      "name": "Sigmoid",
+      "segment": "pbc",
+      "sectors": [
+        "Data/Analytics",
+        "AI/ML"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.sigmoid.com/careers/",
+      "internshipsUrl": "https://www.sigmoid.com/early-careers/",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Early Careers page covers the Young Graduate Program and internships."
+    },
+    {
+      "id": "simplilearn",
+      "name": "Simplilearn",
+      "segment": "pbc",
+      "sectors": [
+        "EdTech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.simplilearn.com/careers",
+      "internshipsUrl": "https://www.simplilearn.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings listed on simplilearn.com/job-openings."
+    },
+    {
+      "id": "surveysparrow",
+      "name": "SurveySparrow",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Kochi"
+      ],
+      "careersUrl": "https://surveysparrow.keka.com/careers",
+      "internshipsUrl": "https://surveysparrow.keka.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Official careers page is the Keka job board."
+    },
+    {
+      "id": "swiggy",
+      "name": "Swiggy",
+      "segment": "pbc",
+      "sectors": [
+        "Food Delivery",
+        "Quick Commerce",
+        "Consumer Tech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Gurugram",
+        "Hyderabad"
+      ],
+      "careersUrl": "https://careers.swiggy.in/",
+      "internshipsUrl": "https://careers.swiggy.in/early-careers",
+      "internshipLinkType": "early-careers",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "Early Careers page covers campus programmes; internships under Explore Jobs."
+    },
+    {
+      "id": "testbook",
+      "name": "Testbook",
+      "segment": "pbc",
+      "sectors": [
+        "EdTech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Noida",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://testbook.com/careers",
+      "internshipsUrl": "https://testbook.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings on the Trakstar job board linked from careers."
+    },
+    {
+      "id": "tredence",
+      "name": "Tredence",
+      "segment": "pbc",
+      "sectors": [
+        "AI/ML",
+        "Data/Analytics"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.tredence.com/careers/greatest-of-ai",
+      "internshipsUrl": "https://www.tredence.com/careers/greatest-of-ai",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings via RippleHire; no dedicated early-careers page."
+    },
+    {
+      "id": "unacademy",
+      "name": "Unacademy",
+      "segment": "pbc",
+      "sectors": [
+        "EdTech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://unacademy.com/careers",
+      "internshipsUrl": "https://unacademy.com/careers",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings on Darwinbox; no tech internship page."
+    },
+    {
+      "id": "uniphore",
+      "name": "Uniphore",
+      "segment": "pbc",
+      "sectors": [
+        "AI/ML",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Chennai"
+      ],
+      "careersUrl": "https://www.uniphore.com/careers/",
+      "internshipsUrl": "https://www.uniphore.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": ""
+    },
+    {
+      "id": "upgrad",
+      "name": "upGrad",
+      "segment": "pbc",
+      "sectors": [
+        "EdTech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.upgrad.com/careers/",
+      "internshipsUrl": "https://www.upgrad.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Jobs on jobs.upgrad.com; Internzip is a learner product."
+    },
+    {
+      "id": "vedantu",
+      "name": "Vedantu",
+      "segment": "pbc",
+      "sectors": [
+        "EdTech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://courses.vedantu.com/career-page/",
+      "internshipsUrl": "https://courses.vedantu.com/career-page/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Official careers page; role listings link to LinkedIn."
+    },
+    {
+      "id": "webengage",
+      "name": "WebEngage",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "MarTech"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Mumbai",
+        "Gurugram",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://webengage.com/current-openings/",
+      "internshipsUrl": "https://webengage.com/current-openings/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Openings listed on WebEngage's official careers page."
+    },
+    {
+      "id": "whatfix",
+      "name": "Whatfix",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "ml",
+        "data",
+        "cloud",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru",
+        "Gurugram"
+      ],
+      "careersUrl": "https://whatfix.com/careers/",
+      "internshipsUrl": "https://whatfix.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "No dedicated internship page; openings linked from careers."
+    },
+    {
+      "id": "wingify",
+      "name": "Wingify",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "MarTech"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre"
+      ],
+      "indiaLocations": [
+        "New Delhi"
+      ],
+      "careersUrl": "https://wingify.com/company/careers/",
+      "internshipsUrl": "https://wingify.com/company/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Cross-team internships mentioned on careers page; openings via Keka."
+    },
+    {
+      "id": "zerodha",
+      "name": "Zerodha",
+      "segment": "pbc",
+      "sectors": [
+        "Fintech",
+        "Broking"
+      ],
+      "techAreas": [
+        "swe",
+        "data",
+        "cloud",
+        "sre",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Bengaluru"
+      ],
+      "careersUrl": "https://careers.zerodha.com/",
+      "internshipsUrl": "https://careers.zerodha.com/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "manual",
+      "lastVerified": "2026-12-22",
+      "note": "No internship programme listed on the careers site."
+    },
+    {
+      "id": "zoho",
+      "name": "Zoho",
+      "segment": "pbc",
+      "sectors": [
+        "SaaS",
+        "Enterprise Software"
+      ],
+      "techAreas": [
+        "swe",
+        "cloud",
+        "sre",
+        "mobile"
+      ],
+      "indiaLocations": [
+        "Chennai",
+        "Tenkasi",
+        "Bengaluru"
+      ],
+      "careersUrl": "https://www.zoho.com/careers/",
+      "internshipsUrl": "https://www.zoho.com/careers/",
+      "internshipLinkType": "fallback",
+      "linkStatus": "ok",
+      "lastVerified": "2026-12-22",
+      "note": "Internship and project-trainee roles are posted on the careers portal."
+    }
+  ]
+}
